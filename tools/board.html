@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Course bench</title>
+    <style>
+      body {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 20px;
+        background: #15324a;
+        color: white;
+        font: 16px system-ui;
+      }
+      section {
+        width: min(480px, 95vw);
+      }
+      canvas {
+        width: 100%;
+        touch-action: none;
+      }
+      textarea {
+        width: 100%;
+        height: 230px;
+      }
+      label {
+        display: block;
+      }
+      input {
+        width: 70%;
+      }
+      #heat {
+        image-rendering: pixelated;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <select></select>
+      <button id="restore">Reset</button> <button id="play">Replay</button>
+      <p>Drag a shape to move it. For walls and gates drag either endpoint.</p>
+      <canvas id="board" width="446" height="570"></canvas>
+    </section>
+    <section>
+      <h2>Course bench</h2>
+      <label>Angle <input type="range" min="-90" max="90" step=".1" id="angle" /></label>
+      <label>Power <input type="range" min="5" max="100" step=".1" id="power" /></label>
+      <p id="info"></p>
+      <button id="scan">Scan ±10° / ±10% around shot</button>
+      <p>
+        Angle increases right, power increases down. Select a cell to replay. Mint is a win, gold is
+        perfect.
+      </p>
+      <canvas id="heat" width="41" height="41" style="height: 180px"></canvas>
+      <textarea readonly></textarea>
+    </section>
+    <script type="module" src="./board.mjs"></script>
+  </body>
+</html>
