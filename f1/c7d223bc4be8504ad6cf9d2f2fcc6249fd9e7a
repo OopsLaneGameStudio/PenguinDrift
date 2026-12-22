@@ -1,0 +1,27 @@
+README.zh-CN.md
+  s_7171e168834da4::t_e9e56dd987df0b 1-27
+  s_7171e168834da4::t_f077d93e77a61e 28
+docs/design.zh-CN.md
+  s_7171e168834da4::t_05dbaaf975f5cf 2,4,10,142,156,184
+README.md
+  s_7171e168834da4::t_e9e56dd987df0b 1-44
+  s_7171e168834da4::t_18bf8d3b87c489 45
+DEVLOG.md
+  s_7171e168834da4::t_c33cbf75aaa3fd 1,3-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "f1c7d223bc4be8504ad6cf9d2f2fcc6249fd9e7a",
+  "prompts": {},
+  "sessions": {
+    "s_7171e168834da4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28274-9a3b-7102-9270-a286f7646b59",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kaining.lkn <kaining.lkn@antgroup.com>"
+    }
+  }
+}
