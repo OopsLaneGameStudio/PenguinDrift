@@ -1,0 +1,27 @@
+AGENTS.md
+  s_7171e168834da4::t_5d026ac2e327ec 1-2
+docs/design.zh-CN.md
+  s_7171e168834da4::t_5d026ac2e327ec 1-184
+DEVLOG.md
+  s_7171e168834da4::t_5d026ac2e327ec 1-2
+  s_7171e168834da4::t_8f4c316017b3ae 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "921054a9b39e047a944a565632c43348db75a0a8",
+  "prompts": {},
+  "sessions": {
+    "s_7171e168834da4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28274-9a3b-7102-9270-a286f7646b59",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "kaining.lkn <kaining.lkn@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5d026ac2e327ec": 143
+  }
+}
